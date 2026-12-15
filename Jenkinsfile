@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'Mhdadhnan0088/two-tier-todo'
+        IMAGE_NAME = 'mhdadhnan/two-tier-todo'
         REGISTRY_CREDENTIALS = 'dockerhub-creds'
     }
 
